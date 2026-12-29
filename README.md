@@ -32,3 +32,7 @@ node scripts/falas.mjs > falas.json
 python scripts/gravar-vozes.py falas.json PASTA_DO_MODELO public/voz
 npm run vozes
 ```
+
+## Publicação
+Cada envio para a `main` testa, gera e publica o jogo em https://vicdant1.github.io/reino-da-matematica/
+(`.github/workflows/publicar.yml`). Em Settings, Pages, a opção Source precisa estar em "GitHub Actions".
